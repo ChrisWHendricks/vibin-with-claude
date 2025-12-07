@@ -45,6 +45,7 @@ for session in epcc_progress.sessions:
 ### Step 3: Offer Reuse Option (If Applicable)
 If prior exploration found within 7 days:
 
+
 ```
 📋 **Prior exploration found from [date]**:
    Area: [exploration target]
